@@ -1678,5 +1678,13 @@
     "timestamp": "2026-11-27T18:40:25.177740+00:00",
     "agentAddress": "0xA073751b8AeCdc6e4586cb0502A95d1961Cf4E87",
     "signature": "1ea67102c471796528d7968f5ed69fad8c350a7d931e61a49a4e67eba59fffe75755031c0f6feb8016f6692ca8e5e549e507f7b1c486644dda5bb416625968e41c"
+  },
+  {
+    "type": "heartbeat",
+    "site": "amykellam.com",
+    "cid": "bafybeiaff4tfewvsuxtafksiwpoeueorrnboycdn6zjjncwgpjt5qp7q5m",
+    "timestamp": "2026-11-28T17:21:08.470878+00:00",
+    "agentAddress": "0xA073751b8AeCdc6e4586cb0502A95d1961Cf4E87",
+    "signature": "d9d2c45052e91aed92991202fbf716479e38fc9ff67dec9204a0cd6c16e94bcd5e820134640b4d10143de82bc52a471d22a9145805d02516af1af5b329b63ef41b"
   }
 ]
