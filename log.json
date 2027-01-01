@@ -1942,5 +1942,13 @@
     "timestamp": "2026-12-31T16:58:01.787172+00:00",
     "agentAddress": "0xA073751b8AeCdc6e4586cb0502A95d1961Cf4E87",
     "signature": "9cb2beb4f152bc55777aa6911fd4de118201ba43a1e46766c260a844376c14c361684c576b6665978c9d1bfd3ae61aaa8d2cfbf1561f94b46b9e2f1060e2c8fd1c"
+  },
+  {
+    "type": "heartbeat",
+    "site": "amykellam.com",
+    "cid": "bafybeiaff4tfewvsuxtafksiwpoeueorrnboycdn6zjjncwgpjt5qp7q5m",
+    "timestamp": "2027-01-01T17:05:15.246869+00:00",
+    "agentAddress": "0xA073751b8AeCdc6e4586cb0502A95d1961Cf4E87",
+    "signature": "0778f8f75a4ca3b79a228dafef0c0d33ac49523d2824a21485bebfbe44a24a07171a27b7c0f3ecd315e9d72ddc0188d73252d747fce7ee4ad0bf5f1b6ce83e731b"
   }
 ]
